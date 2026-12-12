@@ -1,0 +1,20 @@
+GJCC-EDITOR - PROJETO DO SITE (todos os ficheiros na mesma pasta, sem subpastas)
+
+FICHEIROS
+  index.html   estrutura das páginas
+  styles.css   cores, letras e desenho
+  app.js       funcionamento (menu, idiomas PT/EN, formulários, GJCC-ADM)
+  data.js      OS CONTEÚDOS: livros, álbuns, eventos, vídeos, músicas, biografia, blog
+  *.jpg *.png *.svg   as imagens
+
+COMO PÔR NO GITHUB (funciona no telemóvel e no computador)
+  1. Descompacte o zip.
+  2. No repositório: Add file > Upload files. Selecione TODOS os ficheiros de uma vez
+     (index.html, styles.css, app.js, data.js e todas as imagens) e grave com Commit changes.
+  3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+  Não há pastas: tudo fica ao lado do index.html.
+
+GJCC-ADM
+  As alterações ficam guardadas só no navegador de quem as faz. Carregue em
+  "Descarregar data.js" e substitua o data.js do repositório para as publicar.
+  A senha é só uma barreira simples; o código é público.
