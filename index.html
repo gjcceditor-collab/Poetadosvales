@@ -12,7 +12,7 @@
 <a href="#inicio" aria-label="GJCC-EDITOR, início"><img src="logotipo.png" alt="GJCC-EDITOR"></a>
 <div class="hr"><div class="lg" id="lg" role="group" aria-label="Idioma / Language"><button type="button" data-l="pt" aria-pressed="true">PT</button><button type="button" data-l="en" aria-pressed="false">EN</button></div><button class="kebab" id="kb" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"></span></button></div>
 <nav id="menu" aria-label="Menu principal">
-<a href="#inicio">Início</a><a href="#livros">Meus livros</a><a href="#musicas">Minhas músicas</a><a href="#autor">Sobre o autor</a><a href="#coletaneas">Coletâneas</a><a href="#momentos">Momentos</a><a href="#eventos">Eventos</a><a href="#blog">Blog</a><a href="#contactos">Contactos</a><a href="#adm" id="adm-link" hidden>GJCC-ADM</a>
+<a href="#inicio">Início</a><a href="#livros">Meus livros</a><a href="#musicas">Minhas músicas</a><a href="#autor">Sobre o autor</a><a href="#coletaneas">Coletâneas</a><a href="#momentos">Momentos</a><a href="#eventos">Eventos</a><a href="#servicos">Serviços</a><a href="#publicar">Publicar Connosco</a><a href="#blog">Blog</a><a href="#contactos">Contactos</a><a href="#adm" id="adm-link" hidden>GJCC-ADM</a>
 </nav>
 </header>
 
@@ -24,24 +24,11 @@
 <div><a class="btn" href="#livros">Ver os livros</a><a class="btn alt" href="#contactos">Falar comigo</a></div>
 </div>
 <div class="frieze" aria-hidden="true"></div>
-<section class="ad" aria-label="Livros em destaque"><h2 class="adh">Livros em destaque</h2><div class="ad-track" id="track"></div></section>
+<section class="ad" aria-label="Livros em destaque"><h2 class="adh">Livros em destaque</h2><div id="stand"></div></section>
 
 <section class="band" id="home-momentos"><h2>Momentos</h2><div class="albums" id="mom-cards"></div><a class="btn" href="#momentos">Ver todos os momentos</a></section>
 
-<section class="band" id="contacto-form">
-<h2>Falar com a GJCC-EDITOR</h2>
-<p class="lead">Agendar um atendimento, pedir uma edição, comprar um livro, publicar em formato digital ou criar um site para escritor.</p>
-<form id="cf" novalidate>
-<label for="f-nome">Nome completo</label><input id="f-nome" name="nome" autocomplete="name" required>
-<label for="f-tel">Telefone com indicativo</label><input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="+244 9xx xxx xxx" pattern="\+?[0-9 ]{9,18}" required>
-<label for="f-mail">E-mail</label><input id="f-mail" name="mail" type="email" autocomplete="email" required>
-<label for="f-serv">Que tipo de serviço pretende</label>
-<select id="f-serv" name="serv" required><option value="">Escolha uma opção</option><option>Agendar um atendimento</option><option>Edição de um livro</option><option>Compra de um livro</option><option>Publicação digital</option><option>Criação de um site para escritor</option></select>
-<label for="f-msg">Mensagem explicando</label><textarea id="f-msg" name="msg" rows="5" required></textarea>
-<p id="cf-err" class="err" role="alert"></p>
-<button class="btn" type="button" id="cf-wa">Enviar por WhatsApp</button><button class="btn alt" type="button" id="cf-mail">Enviar por e-mail</button>
-</form>
-</section>
+<section class="band" id="home-cta"><h2>Publique connosco</h2><p class="lead">Quer editar o seu livro, criar uma capa ou um site? A GJCC-EDITOR acompanha-o em cada passo.</p><a class="btn" href="#publicar">Publicar Connosco</a><a class="btn alt" target="_blank" rel="noopener" href="https://wa.me/244976249492">Falar no WhatsApp</a></section>
 
 </section>
 
@@ -86,23 +73,43 @@
 <div id="videos"></div>
 <h3 class="sub">Agendar uma apresentação</h3>
 <p class="lead">Quer uma apresentação de uma obra na sua escola, livraria, biblioteca ou comunidade, ou online? Preencha o pedido.</p>
-<form id="ef" novalidate>
-<label for="e-nome">Nome completo</label><input id="e-nome" name="nome" autocomplete="name" required>
-<label for="e-tel">Telefone com indicativo</label><input id="e-tel" name="tel" type="tel" inputmode="tel" placeholder="+244 9xx xxx xxx" pattern="\+?[0-9 ]{9,18}" required>
-<label for="e-mail">E-mail</label><input id="e-mail" name="mail" type="email" autocomplete="email" required>
-<label for="e-modo">Tipo de apresentação</label>
-<select id="e-modo" name="modo" required><option value="">Escolha uma opção</option><option>Presencial</option><option>Virtual (online)</option></select>
-<label for="e-local">Cidade e país</label><input id="e-local" name="local" required>
-<label for="e-data">Data pretendida</label><input id="e-data" name="data" type="date" required>
-<label for="e-msg">Mensagem explicando</label><textarea id="e-msg" name="msg" rows="4" required></textarea>
-<p id="ef-err" class="err" role="alert"></p>
-<button class="btn" type="button" id="ef-wa">Enviar por WhatsApp</button><button class="btn alt" type="button" id="ef-mail">Enviar por e-mail</button>
-</form>
+<button class="btn" type="button" data-sv="Apresentação de obra (presencial ou virtual)">Agendar uma apresentação</button>
 </div></section>
 
 <section class="view" id="v-adm"><div class="page">
 <h2>GJCC-ADM</h2>
 <div id="adm"></div>
+</div></section>
+
+<section class="view" id="v-servicos"><div class="page">
+<h2>Serviços da editora</h2>
+<p class="lead">Escolha o serviço de que precisa e preencha o formulário. Pode enviar o pedido por e-mail para a GJCC-EDITOR ou por WhatsApp.</p>
+<article class="post"><h4>Edição de livros eletrónicos (ebooks)</h4><p>Preparação e publicação do seu livro em formato digital, pronto para chegar ao mundo.</p><button class="btn alt" type="button" data-sv="Edição de livros eletrónicos (ebooks)">Pedir este serviço</button></article>
+<article class="post"><h4>Criação de capas</h4><p>Capas para o seu livro, ao estilo da sua obra.</p><button class="btn alt" type="button" data-sv="Capa e paginação">Pedir este serviço</button></article>
+<article class="post"><h4>Edição de fotos profissionais</h4><p>Tratamento e melhoria das suas fotografias.</p><button class="btn alt" type="button" data-sv="Edição de fotos profissionais">Pedir este serviço</button></article>
+<article class="post"><h4>Criação de websites estáticos profissionais</h4><p>Páginas rápidas e elegantes, ideais para escritores e pequenos negócios.</p><button class="btn alt" type="button" data-sv="Criação de websites estáticos profissionais">Pedir este serviço</button></article>
+</div></section>
+
+<section class="view" id="v-publicar"><div class="page">
+<h2>Publicar Connosco</h2>
+<p class="lead">Tem um livro e quer vê-lo publicado? Conte-nos em que fase está, e a GJCC-EDITOR acompanha a sua obra até à publicação.</p>
+<div class="bkwrap" aria-hidden="true"><div class="bk"><div class="bkin"><div class="base"><img src="logotipo.png" alt=""></div><div class="pg"><div class="f cover"><img src="logotipo.png" alt=""><span>GJCC-EDITOR</span></div><div class="b paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i></div></div><div class="pg"><div class="f paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i><i></i></div><div class="b paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i></div></div><div class="pg"><div class="f paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i><i></i></div><div class="b paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i></div></div><div class="pg"><div class="f paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i><i></i></div><div class="b paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i></div></div><div class="pg"><div class="f paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i><i></i></div><div class="b paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i></div></div></div></div></div>
+<h3 class="sub">Serviços prestados</h3>
+<article class="post"><h4>Edição e diagramação</h4><p>Edição e diagramação de livros, físicos e digitais.</p></article>
+<article class="post"><h4>Capa e paginação</h4><p>Design e projeções de como será a sua capa.</p></article>
+<article class="post"><h4>Produção para além de fronteiras</h4><p>A sua obra, produzida para chegar além de fronteiras.</p></article>
+<h3 class="sub">Pedir um serviço ou agendar a edição</h3>
+<form id="pf" novalidate>
+<label for="p-serv">Serviço pretendido</label><select id="p-serv" name="serv" required><option value="">Escolha uma opção</option><option value="Edição e diagramação de livros (físicos e digitais)">Edição e diagramação de livros (físicos e digitais)</option><option value="Capa e paginação">Capa e paginação</option><option value="Edição de livros eletrónicos (ebooks)">Edição de livros eletrónicos (ebooks)</option><option value="Edição de fotos profissionais">Edição de fotos profissionais</option><option value="Criação de websites estáticos profissionais">Criação de websites estáticos profissionais</option><option value="Apresentação de obra (presencial ou virtual)">Apresentação de obra (presencial ou virtual)</option><option value="Outro assunto">Outro assunto</option></select>
+<label for="p-nome">Nome completo</label><input id="p-nome" name="nome" autocomplete="name" required>
+<label for="p-tel">Número de telefone, com indicativo</label><input id="p-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="+244 9xx xxx xxx" pattern="\+?[0-9 ]{9,18}" required>
+<label for="p-pais">País</label><input id="p-pais" name="pais" autocomplete="country-name" required>
+<label for="p-mail">E-mail</label><input id="p-mail" name="mail" type="email" autocomplete="email" required>
+<label for="p-msg">Mensagem: explique em que nível está o seu livro</label><textarea id="p-msg" name="msg" rows="5" required></textarea>
+<p id="pf-err" class="err" role="alert"></p>
+<button class="btn" type="button" id="pf-mail">Enviar por e-mail</button><button class="btn alt" type="button" id="pf-wa">Enviar por WhatsApp</button>
+<p class="adate">Ao carregar em “Enviar por e-mail”, abre-se o seu e-mail com o pedido pronto para a editora (gjcceditor@gmail.com). Basta carregar em enviar.</p>
+</form>
 </div></section>
 
 <section class="view" id="v-blog"><div class="page">

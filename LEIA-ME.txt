@@ -10,9 +10,8 @@ FICHEIROS
 COMO PÔR NO GITHUB (funciona no telemóvel e no computador)
   1. Descompacte o zip.
   2. No repositório: Add file > Upload files. Selecione TODOS os ficheiros de uma vez
-     (index.html, styles.css, app.js, data.js e todas as imagens) e grave com Commit changes.
+     e grave com Commit changes.
   3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
-  Não há pastas: tudo fica ao lado do index.html.
 
 GJCC-ADM
   As alterações ficam guardadas só no navegador de quem as faz. Carregue em
