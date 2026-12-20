@@ -1,0 +1,9 @@
+/* AUTOR E DESENVOLVEDOR */
+Nome: Gabriel Carlos Cambinza
+Marca: GJCC-EDITOR
+Contacto: gjcceditor@gmail.com
+
+/* SITE */
+Ultima atualizacao: 2026-12-17
+Idiomas: Portugues, English
+Tecnologia: HTML5, CSS3, JavaScript

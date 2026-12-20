@@ -17,3 +17,19 @@ GJCC-ADM
   As alterações ficam guardadas só no navegador de quem as faz. Carregue em
   "Descarregar data.js" e substitua o data.js do repositório para as publicar.
   A senha é só uma barreira simples; o código é público.
+
+PESQUISA NA INTERNET (SEO)
+  - O site já leva título, descrição, palavras-chave, dados estruturados (Pessoa, Editora e Livros)
+    e uma versão para quem não tem JavaScript.
+  - Os ficheiros robots.txt e sitemap.xml têm o endereço SEU-UTILIZADOR.github.io/GJCCEDITOR4.
+    Troque "SEU-UTILIZADOR" pelo seu nome de utilizador do GitHub (nos dois ficheiros).
+  - Depois entre em search.google.com/search-console, adicione o endereço do site e envie o sitemap.xml.
+    A pesquisa pode demorar dias ou semanas a mostrar o site.
+
+SEGURANÇA
+  - Política de segurança (CSP) no index.html: só corre o código do próprio site.
+  - Os botões de pagamento só aceitam links da PayPal; qualquer outro link é ignorado.
+  - Ative a verificação em dois passos no GitHub e na PayPal. É a proteção mais importante:
+    quem entrar na sua conta do GitHub consegue alterar o site.
+  - Troque a senha da GJCC-ADM por uma longa (a "1964" é fraca). Peça-me para a mudar.
+  - Autor e desenvolvedor: Gabriel Carlos Cambinza (meta author, comentários no código e humans.txt).

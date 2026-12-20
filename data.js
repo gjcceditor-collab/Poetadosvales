@@ -89,16 +89,42 @@ window.SITE_DATA={
    ]
   },
   {
-   "t": "Gabriel escritor 2025",
+   "t": "Falou o coração, no largo 1º de Maio, Luanda Angola ",
    "x": "Primeiro de Maio, Largo da independência. ",
    "d": "2026-12-16",
    "p": [
     [
-     "/_blob/83e5f0428699e27910d8c2570c53f3f0",
+     "b-83e5f042.jpg",
+     "",
+     ""
+    ],
+    [
+     "b-5f16725f.jpg",
+     "",
+     ""
+    ],
+    [
+     "b-d873d9f8.jpg",
+     "",
+     ""
+    ],
+    [
+     "b-68b3d291.jpg",
+     "",
+     ""
+    ],
+    [
+     "b-86327eb2.jpg",
+     "",
+     ""
+    ],
+    [
+     "b-f390fa89.jpg",
      "",
      ""
     ]
-   ]
+   ],
+   "id": "a3"
   }
  ],
  "events": [],
@@ -111,7 +137,29 @@ window.SITE_DATA={
  ],
  "posts": [],
  "reviews": [],
- "anth": [],
+ "anth": [
+  {
+   "id": "k1",
+   "t": "Kibala: Sussurros da Terra, Memórias de um Povo",
+   "x": "Colectânea local. Sole Trar Editora.",
+   "d": "",
+   "img": "b-d657036a.jpg"
+  },
+  {
+   "id": "k2",
+   "t": "Alma Latina, Vol. 6",
+   "x": "Coletânea de Autores Latinos no Mundo. Coordenação: José Maria Ramada e Jorge Nuno.",
+   "d": "",
+   "img": "b-816ea0a5.jpg"
+  },
+  {
+   "id": "k3",
+   "t": "Alma Latina, Vol. 7",
+   "x": "Coletânea de Autores Latinos no Mundo. Coordenação: José Maria Ramada e Jorge Nuno.",
+   "d": "",
+   "img": "b-2fdc2c92.jpg"
+  }
+ ],
  "music": [
   {
    "id": "m1",
@@ -169,5 +217,6 @@ window.SITE_DATA={
   "Ainda em 2025, por meio do canal social da poesia no Facebook, o autor teve o privilégio de levar ao mundo uma parte do seu interior, na coletânea mundial “Alma Latina” v6 e v7 (2026). E lança agora a sua segunda obra, “Falou o Coração”, editada pela JMR/Mundo Latino, em nome do Poeta e escritor português José Maria Ramada, e a ele dedicada.",
   "E agora segue o ritmo de dar também oportunidade aos outros sonhos, com a edição de livros eletrónicos (ebooks), com a ascensão da Editora GJCC-EDITOR.",
   "Sugestão: quer editar o seu primeiro livro e vê-lo público a nível global (digital)? Não hesite: vá ao site e solicite o tipo de serviço: edição de livros ebooks, criação de websites profissionais estáticos e micro lojas virtuais."
- ]
+ ],
+ "diplomas": []
 };

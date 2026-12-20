@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://SEU-UTILIZADOR.github.io/GJCCEDITOR4/sitemap.xml

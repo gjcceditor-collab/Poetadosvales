@@ -1,24 +1,42 @@
 <!DOCTYPE html>
+<!-- Autor e desenvolvedor: Gabriel Carlos Cambinza. Código para leitura do navegador. -->
 <html lang="pt"><head>
 <meta charset="utf-8">
-<title>GJCC-EDITOR | Gabriel José Carlos Cambinza</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https: blob:; frame-src https://open.spotify.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>GJCC-EDITOR | Gabriel Carlos Cambinza, Poeta dos vales</title>
 <meta name="claude:search" content="Site oficial do escritor, cantor, radialista e editor angolano Gabriel José Carlos Cambinza, marca GJCC-EDITOR. Biblioteca e loja de livros, músicas, biografia, coletâneas, galeria de momentos e contactos. Fundo com as Pedras Negras de Pungo Andongo.">
+<meta name="description" content="GJCC-EDITOR: site oficial do poeta e escritor angolano Gabriel Carlos Cambinza (Poeta dos vales). Livros digitais, músicas, eventos e serviços de edição de ebooks, capas e websites.">
+<meta name="keywords" content="Gabriel Carlos Cambinza, Poeta dos vales, GJCC-EDITOR, Falou o Coração, Lembrança de Viver, poesia angolana, livros digitais, ebooks, edição de livros, Angola">
+<meta name="author" content="Gabriel Carlos Cambinza">
+<meta name="developer" content="Gabriel Carlos Cambinza">
+<meta name="copyright" content="© 2026 Gabriel Carlos Cambinza">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0d1914">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GJCC-EDITOR">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="GJCC-EDITOR | Gabriel Carlos Cambinza, Poeta dos vales">
+<meta property="og:description" content="GJCC-EDITOR: site oficial do poeta e escritor angolano Gabriel Carlos Cambinza (Poeta dos vales). Livros digitais, músicas, eventos e serviços de edição de ebooks, capas e websites.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Spectral:wght@400;600&family=Figtree:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head><body>
+<noscript><p style="padding:1rem;font-family:Georgia,serif">GJCC-EDITOR, site de Gabriel José Carlos Cambinza (Gabriel Carlos Cambinza, Poeta dos vales), poeta e escritor angolano. Livros digitais: “Falou o Coração” e “Lembrança de Viver”. Serviços de edição de ebooks, capas e websites. Contacto: gjcceditor@gmail.com. Ative o JavaScript para ver o site completo.</p></noscript>
 <header>
 <a href="#inicio" aria-label="GJCC-EDITOR, início"><img src="logotipo.png" alt="GJCC-EDITOR"></a>
 <div class="hr"><div class="lg" id="lg" role="group" aria-label="Idioma / Language"><button type="button" data-l="pt" aria-pressed="true">PT</button><button type="button" data-l="en" aria-pressed="false">EN</button></div><button class="kebab" id="kb" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"></span></button></div>
 <nav id="menu" aria-label="Menu principal">
-<a href="#inicio">Início</a><a href="#livros">Meus livros</a><a href="#musicas">Minhas músicas</a><a href="#autor">Sobre o autor</a><a href="#coletaneas">Coletâneas</a><a href="#momentos">Momentos</a><a href="#eventos">Eventos</a><a href="#servicos">Serviços</a><a href="#publicar">Publicar Connosco</a><a href="#blog">Blog</a><a href="#contactos">Contactos</a><a href="#adm" id="adm-link" hidden>GJCC-ADM</a>
+<a href="#inicio">Início</a><a href="#livros">Minha Loja</a><a href="#musicas">Minhas músicas</a><a href="#autor">Sobre o autor</a><a href="#momentos">Álbum +autor</a><a href="#diplomas">Diplomas</a><a href="#eventos">Eventos</a><a href="#servicos">Serviços</a><a href="#publicar">Publicar Connosco</a><a href="#blog">Blog</a><a href="#contactos">Contactos</a><a href="#adm" id="adm-link" hidden>GJCC-ADM</a>
 </nav>
 </header>
 
 <main>
 <section class="view" id="v-inicio">
 <div class="hero">
+<section id="natal" hidden aria-label="Mensagem de Natal"><div class="tree" aria-hidden="true"><svg viewBox="0 0 200 262" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Árvore de Natal"><defs><linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f9e5d"/><stop offset="1" stop-color="#0d4d2d"/></linearGradient></defs><rect x="90" y="188" width="20" height="30" rx="2" fill="#6b4423"/><path d="M100 28L68 88L132 88Z" fill="url(#tg)" stroke="#0a3d23" stroke-width="1.5" stroke-linejoin="round"/><path d="M100 58L52 132L148 132Z" fill="url(#tg)" stroke="#0a3d23" stroke-width="1.5" stroke-linejoin="round"/><path d="M100 100L34 190L166 190Z" fill="url(#tg)" stroke="#0a3d23" stroke-width="1.5" stroke-linejoin="round"/><path d="M62 92Q100 116 138 92M48 138Q100 166 152 138M38 184Q100 214 162 184" fill="none" stroke="#f5c542" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/><polygon class="star" points="100.0 12.0 102.9 20.0 111.4 20.3 104.8 25.5 107.1 33.7 100.0 29.0 92.9 33.7 95.2 25.5 88.6 20.3 97.1 20.0" fill="#ffd45e" stroke="#fff3b0" stroke-width="1"/><circle class="lt" cx="79.9" cy="74.0" r="3.6" fill="currentColor" style="color:#ff4d4d;animation-delay:0.00s"/><circle class="lt" cx="100.0" cy="77.0" r="3.6" fill="currentColor" style="color:#ffd45e;animation-delay:0.27s"/><circle class="lt" cx="120.1" cy="74.0" r="3.6" fill="currentColor" style="color:#4da6ff;animation-delay:0.54s"/><circle class="lt" cx="75.5" cy="104.0" r="3.6" fill="currentColor" style="color:#ffffff;animation-delay:0.81s"/><circle class="lt" cx="91.8" cy="107.0" r="3.6" fill="currentColor" style="color:#7dff9a;animation-delay:1.08s"/><circle class="lt" cx="108.2" cy="104.0" r="3.6" fill="currentColor" style="color:#ff4d4d;animation-delay:1.35s"/><circle class="lt" cx="124.5" cy="107.0" r="3.6" fill="currentColor" style="color:#ffd45e;animation-delay:1.62s"/><circle class="lt" cx="64.9" cy="124.0" r="3.6" fill="currentColor" style="color:#4da6ff;animation-delay:0.09s"/><circle class="lt" cx="82.4" cy="127.0" r="3.6" fill="currentColor" style="color:#ffffff;animation-delay:0.36s"/><circle class="lt" cx="100.0" cy="124.0" r="3.6" fill="currentColor" style="color:#7dff9a;animation-delay:0.63s"/><circle class="lt" cx="117.6" cy="127.0" r="3.6" fill="currentColor" style="color:#ff4d4d;animation-delay:0.90s"/><circle class="lt" cx="135.1" cy="124.0" r="3.6" fill="currentColor" style="color:#ffd45e;animation-delay:1.17s"/><circle class="lt" cx="72.3" cy="146.0" r="3.6" fill="currentColor" style="color:#4da6ff;animation-delay:1.44s"/><circle class="lt" cx="86.2" cy="149.0" r="3.6" fill="currentColor" style="color:#ffffff;animation-delay:1.71s"/><circle class="lt" cx="100.0" cy="146.0" r="3.6" fill="currentColor" style="color:#7dff9a;animation-delay:0.18s"/><circle class="lt" cx="113.8" cy="149.0" r="3.6" fill="currentColor" style="color:#ff4d4d;animation-delay:0.45s"/><circle class="lt" cx="127.7" cy="146.0" r="3.6" fill="currentColor" style="color:#ffd45e;animation-delay:0.72s"/><circle class="lt" cx="60.3" cy="166.0" r="3.6" fill="currentColor" style="color:#4da6ff;animation-delay:0.99s"/><circle class="lt" cx="76.2" cy="169.0" r="3.6" fill="currentColor" style="color:#ffffff;animation-delay:1.26s"/><circle class="lt" cx="92.1" cy="166.0" r="3.6" fill="currentColor" style="color:#7dff9a;animation-delay:1.53s"/><circle class="lt" cx="107.9" cy="169.0" r="3.6" fill="currentColor" style="color:#ff4d4d;animation-delay:0.00s"/><circle class="lt" cx="123.8" cy="166.0" r="3.6" fill="currentColor" style="color:#ffd45e;animation-delay:0.27s"/><circle class="lt" cx="139.7" cy="169.0" r="3.6" fill="currentColor" style="color:#4da6ff;animation-delay:0.54s"/><circle class="lt" cx="49.5" cy="184.0" r="3.6" fill="currentColor" style="color:#ffffff;animation-delay:0.81s"/><circle class="lt" cx="66.3" cy="187.0" r="3.6" fill="currentColor" style="color:#7dff9a;animation-delay:1.08s"/><circle class="lt" cx="83.2" cy="184.0" r="3.6" fill="currentColor" style="color:#ff4d4d;animation-delay:1.35s"/><circle class="lt" cx="100.0" cy="187.0" r="3.6" fill="currentColor" style="color:#ffd45e;animation-delay:1.62s"/><circle class="lt" cx="116.8" cy="184.0" r="3.6" fill="currentColor" style="color:#4da6ff;animation-delay:0.09s"/><circle class="lt" cx="133.7" cy="187.0" r="3.6" fill="currentColor" style="color:#ffffff;animation-delay:0.36s"/><circle class="lt" cx="150.5" cy="184.0" r="3.6" fill="currentColor" style="color:#7dff9a;animation-delay:0.63s"/><circle cx="84" cy="112" r="5" fill="#e63946"/><circle cx="82" cy="110" r="1.6" fill="#fff" fill-opacity=".8"/><circle cx="118" cy="152" r="5" fill="#f5c542"/><circle cx="116" cy="150" r="1.6" fill="#fff" fill-opacity=".8"/><circle cx="78" cy="172" r="5" fill="#4da6ff"/><circle cx="76" cy="170" r="1.6" fill="#fff" fill-opacity=".8"/><circle cx="126" cy="178" r="5" fill="#e63946"/><circle cx="124" cy="176" r="1.6" fill="#fff" fill-opacity=".8"/><circle cx="102" cy="84" r="5" fill="#f5c542"/><circle cx="100" cy="82" r="1.6" fill="#fff" fill-opacity=".8"/><circle cx="60" cy="186" r="5" fill="#f5c542"/><circle cx="58" cy="184" r="1.6" fill="#fff" fill-opacity=".8"/><circle cx="142" cy="186" r="5" fill="#4da6ff"/><circle cx="140" cy="184" r="1.6" fill="#fff" fill-opacity=".8"/><rect x="58" y="222" width="84" height="28" rx="7" fill="#b8860b" stroke="#ffe08a" stroke-width="1.5"/><text id="natal-y" x="100" y="242" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="19" fill="#fff8e1"></text></svg></div><h2 id="natal-t"></h2><p id="natal-m"></p><p class="natal-s" id="natal-s"></p></section>
 <h1>Gabriel José Carlos Cambinza</h1>
 <p>Escritor, cantor, radialista e editor. Palavras que guardam a terra e a gente.</p>
 <div><a class="btn" href="#livros">Ver os livros</a><a class="btn alt" href="#contactos">Falar comigo</a></div>
@@ -26,16 +44,29 @@
 <div class="frieze" aria-hidden="true"></div>
 <section class="ad" aria-label="Livros em destaque"><h2 class="adh">Livros em destaque</h2><div id="stand"></div></section>
 
-<section class="band" id="home-momentos"><h2>Momentos</h2><div class="albums" id="mom-cards"></div><a class="btn" href="#momentos">Ver todos os momentos</a></section>
+<section class="band" id="home-momentos"><h2>Álbum +autor</h2><div class="albums" id="mom-cards"></div><a class="btn" href="#momentos">Ver todo o álbum</a></section>
 
 <section class="band" id="home-cta"><h2>Publique connosco</h2><p class="lead">Quer editar o seu livro, criar uma capa ou um site? A GJCC-EDITOR acompanha-o em cada passo.</p><a class="btn" href="#publicar">Publicar Connosco</a><a class="btn alt" target="_blank" rel="noopener" href="https://wa.me/244976249492">Falar no WhatsApp</a></section>
 
 </section>
 
 <section class="view" id="v-livros"><div class="page">
-<h2>Meus livros</h2>
+<h2>Minha Loja</h2>
 <div class="shop"><strong>Loja.</strong> Livros em formato digital, com pagamento online pela PayPal. Para qualquer dúvida, fale connosco no WhatsApp.</div>
+<input id="shop-q" class="sq" type="search" placeholder="Pesquisar por título ou autor…" aria-label="Pesquisar" autocomplete="off">
+<nav class="jump" aria-label="Secções da loja"><button type="button" class="chip" data-j="sec-autor">Obras do autor</button><button type="button" class="chip" data-j="sec-nos">Publicadas por nós</button><button type="button" class="chip" data-j="sec-col">Coletâneas</button><button type="button" class="chip" data-j="sec-par">Obras de parceiros</button></nav>
+<h3 class="sub" id="sec-autor">Obras do autor</h3>
 <div id="shop"></div>
+<div id="shop-more"></div>
+<h3 class="sub" id="sec-nos">Publicadas por nós</h3>
+<p class="lead">Obras editadas e publicadas pela GJCC-EDITOR.</p>
+<div id="shop3"></div>
+<div id="shop3-more"></div>
+<h3 class="sub" id="sec-col">Coletâneas</h3>
+<div id="anth"></div>
+<h3 class="sub" id="sec-par">Obras de parceiros</h3>
+<div id="shop2"></div>
+<div id="shop2-more"></div>
 </div></section>
 
 <section class="view" id="v-musicas"><div class="page">
@@ -52,16 +83,17 @@
 </div></div>
 </div></section>
 
-<section class="view" id="v-coletaneas"><div class="page">
-<h2>Coletâneas</h2>
-<div id="anth"></div>
-</div></section>
-
 <section class="view" id="v-momentos"><div class="page">
-<h2>Momentos</h2>
+<h2>Álbum +autor</h2>
 <p class="lead">Fotografias organizadas por álbuns, cada uma com a sua descrição e a data de publicação.</p>
 <div class="chips" id="chips"></div>
 <div id="albums"></div>
+</div></section>
+
+<section class="view" id="v-diplomas"><div class="page">
+<h2>Diplomas</h2>
+<p class="lead">Os diplomas e certificados do autor, com a data, a origem e o nome do diplomado.</p>
+<div id="dips"></div>
 </div></section>
 
 <section class="view" id="v-eventos"><div class="page">
@@ -93,14 +125,14 @@
 <section class="view" id="v-publicar"><div class="page">
 <h2>Publicar Connosco</h2>
 <p class="lead">Tem um livro e quer vê-lo publicado? Conte-nos em que fase está, e a GJCC-EDITOR acompanha a sua obra até à publicação.</p>
-<div class="bkwrap" aria-hidden="true"><div class="bk"><div class="bkin"><div class="base"><img src="logotipo.png" alt=""></div><div class="pg"><div class="f cover"><img src="logotipo.png" alt=""><span>GJCC-EDITOR</span></div><div class="b paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i></div></div><div class="pg"><div class="f paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i><i></i></div><div class="b paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i></div></div><div class="pg"><div class="f paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i><i></i></div><div class="b paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i></div></div><div class="pg"><div class="f paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i><i></i></div><div class="b paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i></div></div><div class="pg"><div class="f paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i><i></i></div><div class="b paper"><img src="logotipo.png" alt=""><i></i><i></i><i></i></div></div></div></div></div>
+<div class="bkwrap" aria-hidden="true"><div class="bk"><div class="bkin"><div class="base"><span class="lo"></span></div><div class="pg"><div class="f cover"><span class="lo"></span><span>GJCC-EDITOR</span></div><div class="b paper"><span class="lo"></span><i></i><i></i><i></i></div></div><div class="pg"><div class="f paper"><span class="lo"></span><i></i><i></i><i></i><i></i></div><div class="b paper"><span class="lo"></span><i></i><i></i><i></i></div></div><div class="pg"><div class="f paper"><span class="lo"></span><i></i><i></i><i></i><i></i></div><div class="b paper"><span class="lo"></span><i></i><i></i><i></i></div></div><div class="pg"><div class="f paper"><span class="lo"></span><i></i><i></i><i></i><i></i></div><div class="b paper"><span class="lo"></span><i></i><i></i><i></i></div></div><div class="pg"><div class="f paper"><span class="lo"></span><i></i><i></i><i></i><i></i></div><div class="b paper"><span class="lo"></span><i></i><i></i><i></i></div></div></div></div></div>
 <h3 class="sub">Serviços prestados</h3>
 <article class="post"><h4>Edição e diagramação</h4><p>Edição e diagramação de livros, físicos e digitais.</p></article>
 <article class="post"><h4>Capa e paginação</h4><p>Design e projeções de como será a sua capa.</p></article>
 <article class="post"><h4>Produção para além de fronteiras</h4><p>A sua obra, produzida para chegar além de fronteiras.</p></article>
 <h3 class="sub">Pedir um serviço ou agendar a edição</h3>
 <form id="pf" novalidate>
-<label for="p-serv">Serviço pretendido</label><select id="p-serv" name="serv" required><option value="">Escolha uma opção</option><option value="Edição e diagramação de livros (físicos e digitais)">Edição e diagramação de livros (físicos e digitais)</option><option value="Capa e paginação">Capa e paginação</option><option value="Edição de livros eletrónicos (ebooks)">Edição de livros eletrónicos (ebooks)</option><option value="Edição de fotos profissionais">Edição de fotos profissionais</option><option value="Criação de websites estáticos profissionais">Criação de websites estáticos profissionais</option><option value="Apresentação de obra (presencial ou virtual)">Apresentação de obra (presencial ou virtual)</option><option value="Outro assunto">Outro assunto</option></select>
+<label for="p-serv">Serviço pretendido</label><select id="p-serv" name="serv" required><option value="">Escolha uma opção</option><option value="Edição e diagramação de livros (físicos e digitais)">Edição e diagramação de livros (físicos e digitais)</option><option value="Capa e paginação">Capa e paginação</option><option value="Edição de livros eletrónicos (ebooks)">Edição de livros eletrónicos (ebooks)</option><option value="Edição de fotos profissionais">Edição de fotos profissionais</option><option value="Criação de websites estáticos profissionais">Criação de websites estáticos profissionais</option><option value="Apresentação de obra (presencial ou virtual)">Apresentação de obra (presencial ou virtual)</option><option value="Coletâneas (saber mais)">Coletâneas (saber mais)</option><option value="Outro assunto">Outro assunto</option></select>
 <label for="p-nome">Nome completo</label><input id="p-nome" name="nome" autocomplete="name" required>
 <label for="p-tel">Número de telefone, com indicativo</label><input id="p-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="+244 9xx xxx xxx" pattern="\+?[0-9 ]{9,18}" required>
 <label for="p-pais">País</label><input id="p-pais" name="pais" autocomplete="country-name" required>

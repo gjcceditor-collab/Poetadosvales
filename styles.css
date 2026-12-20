@@ -1,3 +1,4 @@
+/* Autor e desenvolvedor: Gabriel Carlos Cambinza. Código para leitura do navegador. */
 
 :root{--bg:#f4ecd9;--ink:#1b1410;--muted:#5a4d3f;--card:#ebe0c6;--line:#d2c19a;--red:#7d1f2c;--gold:#8f6a1e;--on-red:#fff6e8;box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1914;--ink:#f1e9d6;--muted:#b3ab97;--card:#15251e;--line:#2c3e33;--red:#b83a4d;--gold:#d4ae5f;--on-red:#fff6e8}}
@@ -77,11 +78,11 @@ input,select,textarea{width:100%;padding:.75rem;font:inherit;color:var(--ink);ba
 #v-livros{--vbg:url("fundo-texto.jpg")}
 #v-musicas{--vbg:url("fundo-estudio.jpg")}
 #v-autor{--vbg:url("fundo-caneta.jpg")}
-#v-coletaneas{--vbg:url("fundo-papel.jpg")}
 #v-momentos{--vbg:url("pedras-negras-1.jpg")}
 #v-eventos{--vbg:url("pedras-negras-2.jpg")}
 #v-servicos{--vbg:url("fundo-clipes.jpg")}
 #v-publicar{--vbg:url("fundo-caneta.jpg")}
+#v-diplomas{--vbg:url("fundo-papel.jpg")}
 #v-blog{--vbg:url("fundo-caderno.jpg")}
 #v-contactos{--vbg:url("fundo-feto.jpg")}
 .view .page{background:color-mix(in srgb,var(--bg) 92%,transparent);border-radius:10px;margin-top:max(34vh,13rem);margin-bottom:2rem;padding-top:2rem;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
@@ -218,3 +219,51 @@ audio,video{width:100%;margin:.5rem 0;border-radius:8px}
 .vcard.vid video{width:100%;aspect-ratio:16/9;background:#000;border-radius:0;margin:0;display:block;object-fit:contain}
 .vcard.vid .vmeta{padding:.8rem 1rem 1rem}
 @media (prefers-reduced-motion:reduce){.globe,.ring,.obi{animation:none}}
+:root{--logo:url("logotipo.png")}
+.lo{display:block;width:70%;height:3rem;background:var(--logo) center/contain no-repeat;flex:none}
+#shop{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));margin-top:.4rem}
+.sbook{border:1px solid var(--line);border-radius:12px;padding:1rem;background:color-mix(in srgb,var(--card) 55%,transparent);content-visibility:auto;contain-intrinsic-size:auto 15rem}
+#shop-more{text-align:center;margin:1.2rem 0}
+.sq{width:100%;margin:.4rem 0 .8rem}
+.arow[hidden]{display:none}
+.agrid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr))}
+.acard2{display:grid;grid-template-columns:7rem 1fr;gap:1rem;align-items:start;border:1px solid var(--line);border-radius:12px;padding:1rem}
+.acard2 .cover{width:100%;aspect-ratio:2/3;object-fit:cover}
+.acard2 h4{font:700 1.45rem "Cormorant Garamond",Georgia,serif;margin:.1rem 0}
+img{max-width:100%}
+html,body{overflow-x:hidden}
+@media(min-width:900px){
+ .page,.band{max-width:62rem}
+ .slist{grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));max-width:64rem}
+ .orbit{--s:30rem}
+}
+@media(max-width:360px){
+ .hero h1{font-size:2.6rem}
+ .lg button{padding:0 .55rem}
+ header img{height:28px}
+}
+#natal{margin-bottom:auto;text-align:center;position:relative;z-index:1}
+#natal[hidden]{display:none}
+.tree{width:min(10.5rem,46vw);margin:0 auto}
+.tree svg{display:block;width:100%;height:auto;overflow:visible}
+.lt{animation:twk 1.8s ease-in-out infinite;filter:drop-shadow(0 0 3px currentColor)}
+@keyframes twk{0%,100%{opacity:1}50%{opacity:.2}}
+.star{transform-box:fill-box;transform-origin:center;animation:glow 2.4s ease-in-out infinite;filter:drop-shadow(0 0 5px #ffd45e)}
+@keyframes glow{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.18);opacity:.8}}
+#natal h2{font-size:clamp(1.7rem,7vw,2.6rem);margin:.5rem 0 .2rem;color:#ffe08a;text-shadow:0 2px 12px #000c}
+#natal-m{max-width:30rem;margin:.2rem auto;font-size:1.05rem;color:#fff;text-shadow:0 1px 8px #000d}
+.natal-s{margin:.3rem 0 0;font-style:italic;color:#ffe9b0;text-shadow:0 1px 8px #000d}
+.hero{position:relative}
+.hero.xmas::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(2px 2px at 70px 90px,#fffc,transparent),radial-gradient(3px 3px at 120px 20px,#fff,transparent),radial-gradient(2px 2px at 160px 130px,#fffd,transparent),radial-gradient(3px 3px at 40px 150px,#fffc,transparent);background-size:200px 200px;animation:snow 16s linear infinite}
+@keyframes snow{to{background-position:0 200px}}
+@media (prefers-reduced-motion:reduce){.lt,.star,.hero.xmas::before{animation:none}}
+#natal #natal-m{font-style:normal;font-weight:600;font-size:1.1rem;color:#fff;text-shadow:0 1px 3px #000b,0 0 10px #0008}
+#natal .natal-s{font-size:.95rem;margin-top:.1rem;color:#fff0c8;text-shadow:0 1px 3px #000b}
+.dgrid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr))}
+.dip{border:1px solid var(--line);border-radius:12px;padding:1rem}
+.dip .dimg{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.dip img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+.dip h4{font:700 1.45rem "Cormorant Garamond",Georgia,serif;margin:.5rem 0 .1rem}
+.dip .dn{font-weight:600;margin:.1rem 0}
+.jump{display:flex;flex-wrap:wrap;gap:.5rem;margin:.2rem 0 .6rem}
+#sec-nos+.lead{margin:-.4rem 0 .8rem}
