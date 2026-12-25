@@ -128,13 +128,7 @@ window.SITE_DATA={
   }
  ],
  "events": [],
- "videos": [
-  {
-   "t": "QUANDO EU ACORDO",
-   "d": "2026-12-11",
-   "u": ""
-  }
- ],
+ "videos": [],
  "posts": [],
  "reviews": [],
  "anth": [
@@ -218,5 +212,25 @@ window.SITE_DATA={
   "E agora segue o ritmo de dar também oportunidade aos outros sonhos, com a edição de livros eletrónicos (ebooks), com a ascensão da Editora GJCC-EDITOR.",
   "Sugestão: quer editar o seu primeiro livro e vê-lo público a nível global (digital)? Não hesite: vá ao site e solicite o tipo de serviço: edição de livros ebooks, criação de websites profissionais estáticos e micro lojas virtuais."
  ],
- "diplomas": []
+ "diplomas": [],
+ "docs": [
+  {
+   "id": "normas",
+   "t": "Normas de publicação",
+   "x": "Leia antes de tudo: as formas de publicação, os direitos de autor e as responsabilidades de cada parte.",
+   "f": "b-ab534fd5.pdf"
+  },
+  {
+   "id": "precos",
+   "t": "Preços por serviços",
+   "x": "Edição, revisão, diagramação e design de capa, para edição virtual (ebook).",
+   "f": "b-401820b2.pdf"
+  },
+  {
+   "id": "contrato",
+   "t": "Contrato de publicação",
+   "x": "O modelo do contrato, assinado pelo autor e pela editora depois de escolhida a forma de publicação.",
+   "f": "b-619bc154.pdf"
+  }
+ ]
 };

@@ -33,3 +33,9 @@ SEGURANÇA
     quem entrar na sua conta do GitHub consegue alterar o site.
   - Troque a senha da GJCC-ADM por uma longa (a "1964" é fraca). Peça-me para a mudar.
   - Autor e desenvolvedor: Gabriel Carlos Cambinza (meta author, comentários no código e humans.txt).
+
+INSTALAR COMO APP (PWA)
+  - O site pede ao visitante, em cada visita, para instalar a app GJCC-EDITOR (Android, Windows, Mac e
+    Chrome/Edge). No iPhone e iPad aparece o aviso para "Adicionar ao ecrã principal".
+  - Só funciona quando o site está em https (o GitHub Pages já está).
+  - Ficheiros: manifest.webmanifest, sw.js e os icon-*.png. Para trocar o ícone, substitua os icon-*.png.

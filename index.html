@@ -13,6 +13,12 @@
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0d1914">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GJCC-EDITOR">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GJCC-EDITOR">
 <meta property="og:locale" content="pt_PT">
@@ -126,6 +132,7 @@
 <h2>Publicar Connosco</h2>
 <p class="lead">Tem um livro e quer vê-lo publicado? Conte-nos em que fase está, e a GJCC-EDITOR acompanha a sua obra até à publicação.</p>
 <div class="bkwrap" aria-hidden="true"><div class="bk"><div class="bkin"><div class="base"><span class="lo"></span></div><div class="pg"><div class="f cover"><span class="lo"></span><span>GJCC-EDITOR</span></div><div class="b paper"><span class="lo"></span><i></i><i></i><i></i></div></div><div class="pg"><div class="f paper"><span class="lo"></span><i></i><i></i><i></i><i></i></div><div class="b paper"><span class="lo"></span><i></i><i></i><i></i></div></div><div class="pg"><div class="f paper"><span class="lo"></span><i></i><i></i><i></i><i></i></div><div class="b paper"><span class="lo"></span><i></i><i></i><i></i></div></div><div class="pg"><div class="f paper"><span class="lo"></span><i></i><i></i><i></i><i></i></div><div class="b paper"><span class="lo"></span><i></i><i></i><i></i></div></div><div class="pg"><div class="f paper"><span class="lo"></span><i></i><i></i><i></i><i></i></div><div class="b paper"><span class="lo"></span><i></i><i></i><i></i></div></div></div></div></div>
+<div class="docs"><p class="note"><strong>Antes de tudo,</strong> descarregue e leia as normas de publicação. Explicam as formas de publicação, os direitos de autor e as responsabilidades de cada parte.</p><div id="docs"></div></div>
 <h3 class="sub">Serviços prestados</h3>
 <article class="post"><h4>Edição e diagramação</h4><p>Edição e diagramação de livros, físicos e digitais.</p></article>
 <article class="post"><h4>Capa e paginação</h4><p>Design e projeções de como será a sua capa.</p></article>
@@ -137,6 +144,7 @@
 <label for="p-tel">Número de telefone, com indicativo</label><input id="p-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="+244 9xx xxx xxx" pattern="\+?[0-9 ]{9,18}" required>
 <label for="p-pais">País</label><input id="p-pais" name="pais" autocomplete="country-name" required>
 <label for="p-mail">E-mail</label><input id="p-mail" name="mail" type="email" autocomplete="email" required>
+<div class="chk"><input id="p-normas" name="normas" type="checkbox" required><label for="p-normas">Li as normas de publicação antes de enviar este pedido</label></div>
 <label for="p-msg">Mensagem: explique em que nível está o seu livro</label><textarea id="p-msg" name="msg" rows="5" required></textarea>
 <p id="pf-err" class="err" role="alert"></p>
 <button class="btn" type="button" id="pf-mail">Enviar por e-mail</button><button class="btn alt" type="button" id="pf-wa">Enviar por WhatsApp</button>
