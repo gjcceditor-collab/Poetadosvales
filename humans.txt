@@ -2,8 +2,10 @@
 Nome: Gabriel Carlos Cambinza
 Marca: GJCC-EDITOR
 Contacto: gjcceditor@gmail.com
+WhatsApp: +244 976 249 492
+Direitos: GJCC-EDITOR - 2026, Gabriel José Carlos Cambinza, Editoras Studio. @GJCCEDITOR, todos os direitos reservados.
 
 /* SITE */
-Ultima atualizacao: 2026-12-17
+Ultima atualizacao: 2026-12-27
 Idiomas: Portugues, English
 Tecnologia: HTML5, CSS3, JavaScript

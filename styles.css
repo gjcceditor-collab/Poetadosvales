@@ -304,10 +304,9 @@ button,a.btn,.chip,select,input{touch-action:manipulation}
 /* Parceiros: quadro ondulado como um rio */
 #parceiros{scroll-margin-top:4.5rem}
 .river{overflow:hidden;padding:2.2rem 0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 160' preserveAspectRatio='none'%3E%3Cpath fill='%23d6ecf1' d='M0 14Q50 0 100 14T200 14T300 14T400 14T500 14T600 14T700 14T800 14V146Q750 160 700 146T600 146T500 146T400 146T300 146T200 146T100 146T0 146Z'/%3E%3Cpath fill='none' stroke='%236aa9bb' stroke-width='2' opacity='.6' d='M0 26Q50 12 100 26T200 26T300 26T400 26T500 26T600 26T700 26T800 26M0 134Q50 148 100 134T200 134T300 134T400 134T500 134T600 134T700 134T800 134'/%3E%3C/svg%3E") center/100% 100% no-repeat}
-.flow{display:flex;width:max-content;animation:flow 32s linear infinite}
+.flow{display:flex;width:max-content;animation:flow 64s linear infinite}
 .flow .half{display:flex}
 .flow a{display:block;flex:none;padding:0 1.5rem}
 .flow img{display:block;height:5.5rem;width:auto}
-.river:hover .flow,.river:focus-within .flow{animation-play-state:paused}
+footer a{color:inherit}
 @keyframes flow{from{transform:translateX(-50%)}to{transform:translateX(0)}}
-@media (prefers-reduced-motion:reduce){.flow{animation:none;width:auto;justify-content:center}.flow .half{flex-wrap:wrap;justify-content:center}.flow .dup{display:none}}
