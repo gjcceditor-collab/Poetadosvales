@@ -131,6 +131,13 @@ window.SITE_DATA={
  "videos": [],
  "posts": [],
  "reviews": [],
+ "partners": [
+  {
+   "n": "José Maria Ramada, Edições Mundo Latino",
+   "img": "parceiro-jmr.webp",
+   "u": "https://josemariaramada.com/"
+  }
+ ],
  "anth": [
   {
    "id": "k1",
